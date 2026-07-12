@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Configurações | Paula Soares Carvalho</title>
+
+
+<link rel="stylesheet" href="../assets/css/style.css">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+</head>
+
+
+<body>
+
+
+<div class="admin-layout">
+
+
+
+<aside class="sidebar">
+
+
+<div class="admin-logo">
+
+<img src="../../assets/images/logo.png">
+
+<h2>
+Paula Soares
+</h2>
+
+</div>
+
+
+
+<nav>
+
+
+<a href="../dashboard.html">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</a>
+
+
+
+<a href="./pages/clientes.html">
+
+<i class="fa-solid fa-users"></i>
+
+Clientes
+
+</a>
+
+
+
+<a href="./pages/agenda.html">
+
+<i class="fa-solid fa-calendar"></i>
+
+Agenda
+
+</a>
+
+
+
+<a href="./pages/mensagens.html">
+
+<i class="fa-solid fa-message"></i>
+
+Mensagens
+
+</a>
+
+
+
+<a href="./pages/documentos.html">
+
+<i class="fa-solid fa-file"></i>
+
+Documentos
+
+</a>
+
+
+
+<a href="./pages/configuracoes.html" class="active">
+
+<i class="fa-solid fa-gear"></i>
+
+Configurações
+
+</a>
+
+
+
+</nav>
+
+
+
+<button id="logout">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Sair
+
+</button>
+
+
+
+</aside>
+
+
+
+
+
+
+
+<main class="admin-page">
+
+
+
+<div class="page-header">
+
+
+<div>
+
+<h1>
+
+Configurações
+
+</h1>
+
+
+<p>
+
+Gerencie as informações do escritório.
+
+</p>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+<section class="settings-box">
+
+
+
+<h2>
+
+Perfil da Advogada
+
+</h2>
+
+
+
+<div class="settings-form">
+
+
+
+<div class="input-group">
+
+
+<label>
+
+Nome completo
+
+</label>
+
+
+<input
+
+id="configNome"
+
+value="Paula Katiene Soares Correia Carvalho">
+
+
+</div>
+
+
+
+
+
+<div class="input-group">
+
+
+<label>
+
+OAB
+
+</label>
+
+
+<input
+
+id="configOab"
+
+value="OAB/RN 14.059">
+
+
+</div>
+
+
+
+
+
+
+<div class="input-group">
+
+
+<label>
+
+WhatsApp
+
+</label>
+
+
+<input
+
+id="configWhatsapp"
+
+value="5584988642204">
+
+
+</div>
+
+
+
+
+
+
+
+<div class="input-group">
+
+
+<label>
+
+Email
+
+</label>
+
+
+<input
+
+id="configEmail"
+
+value="paulakatiene@yahoo.com.br">
+
+
+</div>
+
+
+
+
+
+
+
+<div class="input-group full">
+
+
+<label>
+
+Descrição do escritório
+
+</label>
+
+
+<textarea
+
+id="configDescricao">
+
+
+Atendimento jurídico com ética, responsabilidade e excelência.
+
+
+</textarea>
+
+
+</div>
+
+
+
+
+
+
+<button onclick="salvarConfiguracoes()">
+
+Salvar alterações
+
+</button>
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<section class="settings-box">
+
+
+<h2>
+
+Preferências
+
+</h2>
+
+
+
+
+<div class="preference">
+
+
+<label>
+
+<input
+
+type="checkbox"
+
+id="notificacoes"
+
+checked>
+
+
+Receber notificações de novos atendimentos
+
+</label>
+
+
+</div>
+
+
+
+
+<div class="preference">
+
+
+<label>
+
+<input
+
+type="checkbox"
+
+id="backup">
+
+
+Ativar lembrete de backup
+
+</label>
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+</main>
+
+
+
+</div>
+
+
+
+<script src="../assets/js/script.js"></script>
+
+</body>
+
+
+</html>

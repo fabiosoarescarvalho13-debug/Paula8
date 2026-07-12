@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Clientes | Paula Soares Carvalho</title>
+
+
+<link rel="stylesheet" href="../assets/css/style.css">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+</head>
+
+
+<body>
+
+
+
+<button id="adminMenu">
+
+<i class="fa-solid fa-bars"></i>
+
+</button>
+
+
+
+
+<div class="admin-layout">
+
+
+
+<!-- SIDEBAR -->
+
+
+<aside class="sidebar">
+
+
+<div class="admin-logo">
+
+<img src="../../assets/images/logo.png">
+
+<h2>
+Paula Soares
+</h2>
+
+</div>
+
+
+
+
+<nav>
+
+
+<a href="../dashboard.html">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</a>
+
+
+
+<a href="pages/clientes.html" class="active">
+
+<i class="fa-solid fa-users"></i>
+
+Clientes
+
+</a>
+
+
+
+<a href="./pages/agenda.html">
+
+<i class="fa-solid fa-calendar"></i>
+
+Agenda
+
+</a>
+
+
+
+<a href="./pages/mensagens.html">
+
+<i class="fa-solid fa-message"></i>
+
+Mensagens
+
+</a>
+
+
+
+<a href="./pages/documentos.html">
+
+<i class="fa-solid fa-file"></i>
+
+Documentos
+
+</a>
+
+
+
+<a href="./pages/configuracoes.html">
+
+<i class="fa-solid fa-gear"></i>
+
+Configurações
+
+</a>
+
+
+</nav>
+
+
+
+<button id="logout">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Sair
+
+</button>
+
+
+
+</aside>
+
+
+
+
+
+
+
+<!-- CONTEÚDO -->
+
+
+<main class="admin-page">
+
+
+
+<div class="page-header">
+
+
+<div>
+
+<h1>
+
+Clientes
+
+</h1>
+
+
+<p>
+
+Gerencie os clientes do escritório.
+
+</p>
+
+</div>
+
+
+
+<div class="stat-box">
+
+
+<i class="fa-solid fa-users"></i>
+
+
+<div>
+
+<span>Total</span>
+
+<strong id="clientesTotal">
+
+0
+
+</strong>
+
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+<!-- CADASTRO -->
+
+
+<section class="client-form">
+
+
+
+<h2>
+
+Novo Cliente
+
+</h2>
+
+
+
+<div class="form-box">
+
+
+
+<input
+
+id="nomeCliente"
+
+placeholder="Nome completo">
+
+
+
+<input
+
+id="telefoneCliente"
+
+placeholder="WhatsApp">
+
+
+
+<select id="areaCliente">
+
+
+<option value="">
+
+Área jurídica
+
+</option>
+
+
+<option>
+
+Direito Civil
+
+</option>
+
+
+<option>
+
+Direito de Família
+
+</option>
+
+
+<option>
+
+Direito do Consumidor
+
+</option>
+
+
+<option>
+
+Consultoria Jurídica
+
+</option>
+
+
+</select>
+
+
+
+<button onclick="adicionarCliente()">
+
+Adicionar
+
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- BUSCA -->
+
+
+<section class="search-box">
+
+
+<i class="fa-solid fa-search"></i>
+
+
+<input
+
+id="buscarCliente"
+
+placeholder="Pesquisar cliente..."
+
+onkeyup="buscarCliente()">
+
+
+
+</section>
+
+
+
+
+
+
+
+<!-- LISTA -->
+
+
+<section>
+
+
+<div id="listaClientes">
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+</main>
+
+
+
+</div>
+
+
+
+<script src="../assets/js/script.js"></script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Documentos | Paula Soares Carvalho</title>
+
+
+<link rel="stylesheet" href="../assets/css/style.css">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+</head>
+
+
+<body>
+
+
+<div class="admin-layout">
+
+
+
+<aside class="sidebar">
+
+
+<div class="admin-logo">
+
+<img src="../../assets/images/logo.png">
+
+<h2>
+Paula Soares
+</h2>
+
+</div>
+
+
+
+<nav>
+
+
+<a href="../dashboard.html">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</a>
+
+
+<a href="./pages/clientes.html">
+
+<i class="fa-solid fa-users"></i>
+
+Clientes
+
+</a>
+
+
+<a href="./pages/agenda.html">
+
+<i class="fa-solid fa-calendar"></i>
+
+Agenda
+
+</a>
+
+
+<a href="./pages/mensagens.html">
+
+<i class="fa-solid fa-message"></i>
+
+Mensagens
+
+</a>
+
+
+
+<a href="./pages/documentos.html" class="active">
+
+<i class="fa-solid fa-file"></i>
+
+Documentos
+
+</a>
+
+
+
+<a href="./pages/configuracoes.html">
+
+<i class="fa-solid fa-gear"></i>
+
+Configurações
+
+</a>
+
+
+</nav>
+
+
+
+<button id="logout">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Sair
+
+</button>
+
+
+</aside>
+
+
+
+
+
+
+<main class="admin-page">
+
+
+
+<div class="page-header">
+
+
+<div>
+
+<h1>
+Documentos
+</h1>
+
+
+<p>
+Organização dos arquivos jurídicos.
+</p>
+
+
+</div>
+
+
+
+
+<div class="stat-box">
+
+
+<i class="fa-solid fa-folder"></i>
+
+
+<div>
+
+<span>Total</span>
+
+<strong id="totalDocumentos">
+0
+</strong>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<section class="document-form">
+
+
+<h2>
+Novo Documento
+</h2>
+
+
+
+<div class="form-box">
+
+
+<input
+id="clienteDocumento"
+placeholder="Cliente">
+
+
+<select id="categoriaDocumento">
+
+
+<option>
+Categoria
+</option>
+
+
+<option>
+Processo
+</option>
+
+
+<option>
+Contrato
+</option>
+
+
+<option>
+Petição
+</option>
+
+
+<option>
+Documento pessoal
+</option>
+
+
+<option>
+Comprovante
+</option>
+
+
+<option>
+Outros
+</option>
+
+
+</select>
+
+
+
+<input
+
+id="nomeDocumento"
+
+placeholder="Nome do arquivo">
+
+
+<input
+
+id="descricaoDocumento"
+
+placeholder="Descrição">
+
+
+
+<div class="upload-area">
+
+
+<label 
+for="arquivoDocumento"
+class="file-upload-label">
+
+<i class="fa-solid fa-cloud-arrow-up"></i>
+
+Escolher documento
+
+</label>
+
+
+
+<input
+
+type="file"
+
+id="arquivoDocumento"
+
+accept=".pdf,.doc,.docx,.jpg,.jpeg,.png">
+
+
+
+<p id="nomeArquivo"
+class="file-name">
+
+Nenhum arquivo selecionado
+
+</p>
+
+
+</div>
+
+
+<button onclick="adicionarDocumento()">
+
+Salvar
+
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section class="document-tools">
+
+
+<input
+
+id="buscarDocumento"
+
+placeholder="Pesquisar documento..."
+
+onkeyup="buscarDocumento()">
+
+
+
+<select id="filtroDocumento"
+onchange="filtrarDocumento()">
+
+
+<option value="todos">
+
+Todas categorias
+
+</option>
+
+
+<option>
+
+Processo
+
+</option>
+
+
+<option>
+
+Contrato
+
+</option>
+
+
+<option>
+
+Petição
+
+</option>
+
+
+<option>
+
+Documento pessoal
+
+</option>
+
+
+<option>
+
+Comprovante
+
+</option>
+
+
+</select>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+<section id="listaDocumentos">
+
+
+</section>
+
+
+
+
+
+</main>
+
+
+</div>
+
+
+
+<script src="../assets/js/script.js"></script>
+
+
+</body>
+
+</html>

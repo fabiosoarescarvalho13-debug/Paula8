@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+
+<title>Mensagens | Paula Soares Carvalho</title>
+
+
+<link rel="stylesheet" href="../assets/css/style.css">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+</head>
+
+
+<body>
+
+
+
+<div class="admin-layout">
+
+
+
+<aside class="sidebar">
+
+
+<div class="admin-logo">
+
+<img src="../../assets/images/logo.png">
+
+<h2>
+Paula Soares
+</h2>
+
+</div>
+
+
+
+<nav>
+
+
+<a href="../dashboard.html">
+
+<i class="fa-solid fa-house"></i>
+Dashboard
+
+</a>
+
+
+<a href="./pages/clientes.html">
+
+<i class="fa-solid fa-users"></i>
+Clientes
+
+</a>
+
+
+<a href="./pages/agenda.html">
+
+<i class="fa-solid fa-calendar"></i>
+Agenda
+
+</a>
+
+
+
+<a href="./pages/mensagens.html" class="active">
+
+<i class="fa-solid fa-message"></i>
+Mensagens
+
+</a>
+
+
+
+<a href="./pages/documentos.html">
+
+<i class="fa-solid fa-file"></i>
+Documentos
+
+</a>
+
+
+
+<a href="./pages/configuracoes.html">
+
+<i class="fa-solid fa-gear"></i>
+Configurações
+
+</a>
+
+
+</nav>
+
+
+
+<button id="logout">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Sair
+
+</button>
+
+
+
+</aside>
+
+
+
+
+
+
+
+<main class="admin-page">
+
+
+
+<div class="page-header">
+
+
+<div>
+
+<h1>
+Mensagens
+</h1>
+
+
+<p>
+Central de atendimento jurídico.
+</p>
+
+</div>
+
+
+
+<div class="stat-box">
+
+
+<i class="fa-solid fa-envelope"></i>
+
+
+<div>
+
+<span>Pendentes</span>
+
+<strong id="mensagensPendentes">
+0
+</strong>
+
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+<section class="message-tools">
+
+
+<input
+
+id="buscarMensagem"
+
+placeholder="Pesquisar cliente..."
+
+onkeyup="buscarMensagem()">
+
+
+<select id="filtroStatus"
+onchange="filtrarMensagens()">
+
+
+<option value="todos">
+
+Todos
+
+</option>
+
+
+<option value="Pendente">
+
+Pendentes
+
+</option>
+
+
+<option value="Análise">
+
+Em análise
+
+</option>
+
+
+<option value="Respondida">
+
+Respondidas
+
+</option>
+
+
+</select>
+
+
+</section>
+
+
+
+
+
+
+
+<section id="mensagens">
+
+
+</section>
+
+
+
+
+
+</main>
+
+
+</div>
+
+
+
+<script src="../assets/js/script.js"></script>
+
+
+</body>
+
+</html>

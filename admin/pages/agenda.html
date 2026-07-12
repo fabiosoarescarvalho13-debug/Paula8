@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Agenda | Paula Soares Carvalho</title>
+
+
+<link rel="stylesheet" href="../assets/css/style.css">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+</head>
+
+
+<body>
+
+
+<div class="admin-layout">
+
+
+
+<aside class="sidebar">
+
+
+<div class="admin-logo">
+
+<img src="../../assets/images/logo.png">
+
+<h2>
+Paula Soares
+</h2>
+
+</div>
+
+
+
+
+<nav>
+
+
+<a href="../dashboard.html">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</a>
+
+
+<a href="./pages/clientes.html">
+
+<i class="fa-solid fa-users"></i>
+
+Clientes
+
+</a>
+
+
+
+<a href="./pages/agenda.html" class="active">
+
+<i class="fa-solid fa-calendar"></i>
+
+Agenda
+
+</a>
+
+
+
+<a href="./pages/mensagens.html">
+
+<i class="fa-solid fa-message"></i>
+
+Mensagens
+
+</a>
+
+
+
+<a href="./pages/documentos.html">
+
+<i class="fa-solid fa-file"></i>
+
+Documentos
+
+</a>
+
+
+
+<a href="./pages/configuracoes.html">
+
+<i class="fa-solid fa-gear"></i>
+
+Configurações
+
+</a>
+
+
+
+</nav>
+
+
+
+
+<button id="logout">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Sair
+
+</button>
+
+
+</aside>
+
+
+
+
+
+
+
+<main class="admin-page">
+
+
+
+<div class="page-header">
+
+
+<div>
+
+
+<h1>
+
+Agenda Jurídica
+
+</h1>
+
+
+<p>
+
+Controle de consultas e compromissos.
+
+</p>
+
+
+</div>
+
+
+
+
+<div class="stat-box">
+
+
+<i class="fa-solid fa-calendar-check"></i>
+
+
+<div>
+
+<span>
+
+Consultas
+
+</span>
+
+
+<strong id="totalAgenda">
+
+0
+
+</strong>
+
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<section class="agenda-form">
+
+
+<h2>
+
+Nova Consulta
+
+</h2>
+
+
+
+<div class="form-box">
+
+
+
+<input
+
+id="clienteAgenda"
+
+placeholder="Nome do cliente">
+
+
+
+<input
+
+id="dataAgenda"
+
+type="date">
+
+
+
+<input
+
+id="horaAgenda"
+
+type="time">
+
+
+
+
+
+<select id="areaAgenda">
+
+
+<option>
+
+Área jurídica
+
+</option>
+
+
+<option>
+
+Direito Civil
+
+</option>
+
+
+<option>
+
+Direito de Família
+
+</option>
+
+
+<option>
+
+Direito do Consumidor
+
+</option>
+
+
+<option>
+
+Consultoria
+
+</option>
+
+
+</select>
+
+
+
+
+<button onclick="adicionarConsulta()">
+
+Agendar
+
+</button>
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+<section class="calendar-title">
+
+<h2>
+
+Próximos atendimentos
+
+</h2>
+
+</section>
+
+
+
+
+
+
+<section id="listaAgenda">
+
+
+</section>
+
+
+
+
+
+
+</main>
+
+
+</div>
+
+
+
+<script src="../assets/js/script.js"></script>
+
+
+</body>
+
+</html>

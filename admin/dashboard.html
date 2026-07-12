@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard | Paula Soares Carvalho</title>
+
+
+<link rel="stylesheet" href="assets/css/style.css">
+
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+</head>
+
+
+<body>
+
+
+<button id="adminMenu">
+
+<i class="fa-solid fa-bars"></i>
+
+</button>
+
+
+
+<div class="admin-layout">
+
+
+
+<!--================ SIDEBAR =================-->
+
+<aside class="sidebar">
+
+
+<div class="admin-logo">
+
+
+<img src="../assets/images/logo.png"
+alt="Logo Paula Soares Carvalho">
+
+
+<h2>
+Paula Soares
+</h2>
+
+
+</div>
+
+
+
+<nav>
+
+
+<a href="../dashboard.html" class="active">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</a>
+
+
+
+<a href="./pages/clientes.html">
+
+<i class="fa-solid fa-users"></i>
+
+Clientes
+
+</a>
+
+
+
+<a href="./pages/agenda.html">
+
+<i class="fa-solid fa-calendar"></i>
+
+Agenda
+
+</a>
+
+
+
+<a href="./pages/mensagens.html">
+
+<i class="fa-solid fa-message"></i>
+
+Mensagens
+
+</a>
+
+
+
+<a href="./pages/documentos.html">
+
+<i class="fa-solid fa-file"></i>
+
+Documentos
+
+</a>
+
+
+
+<a href="./pages/configuracoes.html">
+
+<i class="fa-solid fa-gear"></i>
+
+Configurações
+
+</a>
+
+
+
+</nav>
+
+
+
+<button id="logout">
+
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+
+Sair
+
+
+</button>
+
+
+
+</aside>
+
+
+
+
+
+
+<!--================ CONTEÚDO =================-->
+
+
+
+<main class="dashboard">
+
+
+
+<header class="topbar">
+
+
+<div>
+
+<h1>
+
+Dashboard
+
+</h1>
+
+
+<p>
+
+Escritório Digital de Advocacia
+
+</p>
+
+
+</div>
+
+
+
+<span>
+
+Dra. Paula Soares Carvalho
+
+</span>
+
+
+</header>
+
+
+
+
+
+
+
+<!--================ CARDS =================-->
+
+
+
+<section class="cards">
+
+
+
+<div class="card">
+
+
+<div class="card-icon">
+
+<i class="fa-solid fa-users"></i>
+
+</div>
+
+
+<div>
+
+
+<h3>
+Clientes
+</h3>
+
+
+<strong id="totalClientes">
+
+0
+
+</strong>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="card">
+
+
+<div class="card-icon">
+
+<i class="fa-solid fa-calendar-check"></i>
+
+</div>
+
+
+<div>
+
+
+<h3>
+Consultas
+</h3>
+
+
+<strong id="totalConsultas">
+
+0
+
+</strong>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="card">
+
+
+<div class="card-icon">
+
+<i class="fa-solid fa-envelope"></i>
+
+</div>
+
+
+<div>
+
+
+<h3>
+Mensagens
+</h3>
+
+
+<strong id="totalMensagens">
+
+0
+
+</strong>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="card">
+
+
+<div class="card-icon">
+
+<i class="fa-solid fa-folder"></i>
+
+</div>
+
+
+<div>
+
+
+<h3>
+Processos
+</h3>
+
+
+<strong id="totalProcessos">
+
+0
+
+</strong>
+
+
+</div>
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+<!--================ ÚLTIMAS MENSAGENS =================-->
+
+
+
+<section class="recent">
+
+
+<div class="section-title">
+
+
+<h2>
+
+Últimas solicitações
+
+</h2>
+
+
+<a href="pages/mensagens.html">
+
+Ver todas
+
+</a>
+
+
+</div>
+
+
+
+
+<div id="ultimasMensagens">
+
+
+<div class="recent-card">
+
+
+<p>
+
+Nenhuma solicitação recebida.
+
+</p>
+
+
+</div>
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+<!--================ BEM VINDO =================-->
+
+
+
+<section class="welcome">
+
+
+
+<h2>
+
+Bem-vinda, Dra. Paula
+
+</h2>
+
+
+
+<p>
+
+Gerencie clientes, mensagens, consultas e documentos
+do escritório através deste painel administrativo.
+
+</p>
+
+
+
+</section>
+
+
+
+
+</main>
+
+
+
+
+</div>
+
+
+
+
+<script src="assets/js/script.js"></script>
+
+
+</body>
+
+</html>
+
